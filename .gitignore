@@ -1,0 +1,7 @@
+build/
+dist/
+out/
+nbproject/private/
+*.laccdb
+.DS_Store
+Thumbs.db
