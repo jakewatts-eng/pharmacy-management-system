@@ -6,6 +6,10 @@ Built in Java (Swing) with a Microsoft Access database, as my Grade 12 IT Practi
 
 ![Manager dashboard](docs/screenshots/manager-dashboard.png)
 
+## How this was built
+
+This is my Grade 12 Information Technology Practical Assessment Task. The design and the majority of the code are my own work. I used an AI assistant in places to speed things up, mostly for repetitive code and for working out why something would not compile, and I can explain how every part of the system works.
+
 ## What it does
 
 The system follows a prescription from the counter to the shelf:
